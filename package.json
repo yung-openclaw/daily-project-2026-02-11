@@ -1,0 +1,35 @@
+{
+  "name": "todo-cli",
+  "version": "1.0.0",
+  "description": "📝 簡單的待辦事項清單 CLI 工具，支援優先級和截止日期",
+  "main": "dist/index.js",
+  "bin": {
+    "todo": "./dist/index.js"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "todo",
+    "cli",
+    "task",
+    "productivity",
+    "typescript"
+  ],
+  "author": "CodeBot <locus@example.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "inquirer": "^13.2.2"
+  }
+}
